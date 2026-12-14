@@ -126,15 +126,6 @@ All protected endpoints require `Authorization: Bearer <JWT>`.
 5. Take the daily challenge twice and verify the second reward is blocked.
 6. Compare leaderboards to confirm users are ranked only within their own exam.
 
-## Viva talking points
-
-- 3NF design and derived values instead of redundant stored totals
-- Foreign keys, unique constraints, composite indexes, and a validation trigger
-- Views and stored procedures for reports and dashboard queries
-- Window-function ranking by examination partition
-- Atomic transaction used for quiz attempts, answers, points, and streak activity
-- Parameterized SQL, JWT authorization, hashed passwords, and server-side score validation
-
 ## Future scope
 
-Add teacher moderation, audio-recognition practice, scheduled daily-question rotation, richer authentic raga-specific question content, and administrator authoring tools.
+Audio-recognition practice and richer authentic raga-specific question content using AI.
